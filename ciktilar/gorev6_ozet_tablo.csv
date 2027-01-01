@@ -1,0 +1,3 @@
+Veri seti,Kişi,Pencere,Tepe F1,HR MAE (önce),HR RMSE (önce),HR MAE (kapı sonrası),HR RMSE (kapı sonrası),Kalan pencere %,"HR MAE (ideal kapı, üst sınır)",Kapı AUC
+ppg_sport,30,78000,0.586,15.252,23.776,4.227,11.522,30.877,1.642,0.902
+ppg_dalia,15,64697,,9.656,15.817,3.637,7.539,50.129,1.907,0.875

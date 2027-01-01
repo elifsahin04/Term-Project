@@ -1,0 +1,5 @@
+duzey,model,n,Dogruluk,Dengeli_dogruluk,F1,Precision,Recall,AUC,AUC_alt,AUC_ust
+kişi,Logistic Regression,35,0.9143,0.9112,0.9231,0.9,0.9474,0.8783,0.6941,1.0
+kişi,Random Forest,35,0.9429,0.9375,0.95,0.9048,1.0,0.9605,0.8693,1.0
+pencere,Logistic Regression,1331,0.8362,0.8342,0.8505,0.8435,0.8575,0.8811,,
+pencere,Random Forest,1331,0.849,0.8422,0.8689,0.8222,0.9212,0.9168,,
